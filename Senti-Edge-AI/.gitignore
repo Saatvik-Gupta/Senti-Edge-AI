@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+*.log
+models/
+.venv/
+backend/
+~$*
+server/t1.mjs
+server/t2.mjs
+
+# documents (kept locally, not on GitHub)
+*.pdf
+*.docx
+*.pptx
